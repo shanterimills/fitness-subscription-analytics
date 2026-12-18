@@ -1,24 +1,40 @@
-# Project Churn Prediction
+# Project:  Subscription Analytics Project
 
-## Key Insight
+## Key Insights
 
-The Logistic Regression model achieved the highest Recall and was selected as the best model for this project.
+### Customer Cohort Analysis
 
-- Accuracy: 0.805
-- Precision: 0.794
-- Recall: 0.850
+The analysis showed that customer retention steadily declined during the first three months. Approximately 85% of customers remained active after Month 1, dropping to 78% in Month 2 and 50% by Month 3.
+The biggest decline occurred in Month 3, when nearly half of customers were no longer making transactions. This suggests that the first three months are an important period for keeping customers engaged.
+Reviewing customer activity and subscription cancellations during the first 90 days could help identify why customers are leaving and where improvements could be made.
 
-Recall was considered the most important metric because the main objective of churn prediction is to identify customers who are likely to leave the company. The Logistic Regression model achieved the highest Accuracy, Precision and Recall scores, making it the strongest overall performer and the best choice for this business problem. From a business perspective, identifying potential churners early allows the company to take action before customers leave. By targeting these customers with retention efforts, such as personalized outreach, special offers, or enhanced customer support, the company can improve customer retention and reduce revenue loss. 
+### Revenue Forecast Analysis
+
+Subscription revenue showed an overall increase, although there were noticeable declines in January 2025 and January 2026. These declines may suggest a seasonal pattern, but more historical data would be needed to confirm this.
+The 12-month forecast projects continued revenue growth, reaching approximately $320,616 in monthly subscription revenue by January 2027.
+Although the historical data showed declines in January, the forecast does not reflect that same pattern. Instead, it projects steady growth over the next 12 months.
+
+### CAC vs. LTV Analysis
+
+The analysis showed that both the 2024 and 2025 customer groups took approximately 12 months to recover their customer acquisition costs.
+- **2024:** Acquisition costs totaled $501,537, with cumulative revenue reaching $528,892 by December 2024.
+- **2025:** Acquisition costs totaled $1,162,459, with cumulative revenue reaching $1,231,980 by December 2025.
+Although acquisition costs were higher in 2025, both groups recovered their costs within the same timeframe.
 
 ## Business Impact
 
-The trade-off is that a model optimized for higher recall may identify some customers as potential churners when they were not actually planning to leave. However, in this scenario, the cost of additional retention efforts is often outweighed by the benefit of identifying more at-risk customers before they churn.
+The analysis highlights three areas that could affect the company's subscription performance:
+- **Customer Retention:** The decline in customer activity during the first three months could affect long-term subscription revenue.
+- **Revenue Growth:** The forecast suggests continued revenue growth, which could help the business plan for future expenses and investments.
+- **Customer Acquisition:** Both customer groups recovered their acquisition costs within approximately 12 months, providing insight into how long it takes to recover the money spent acquiring customers.
 
-Additionally, the Logistic Regression model demonstrated more consistent performance between the training and test datasets, with a train-test accuracy gap of only 0.009. In comparison, the Decision Tree model had a larger gap of 0.025, indicating higher risk of overfitting. This provides additional confidence that the Logistic Regression model will perform reliably on new customer data.
 
-## Recommendation
+## Recommendations
 
-Based on these findings, recommend implementing the Logistic Regression model to identify customers at risk of churning and prioritize retention efforts toward those customers before they leave the company.  
+Based on the analysis, the following actions could help improve subscription performance:
+- **Review Customer Retention:** Look more closely at customer activity and cancellations during the first 90 days to better understand why customers stop making transactions.
+- **Monitor Revenue Trends:** Continue tracking monthly subscription revenue to determine whether the January declines are part of a recurring seasonal pattern.
+- **Track Acquisition:** Monitor customer acquisition spending and the time needed to recover those costs to help evaluate future marketing investments.
 
 
 
