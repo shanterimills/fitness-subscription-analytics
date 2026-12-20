@@ -10,9 +10,17 @@ Reviewing customer activity and subscription cancellations during the first 90 d
 
 ### Revenue Forecast Analysis
 
-Subscription revenue showed an overall increase, although there were noticeable declines in January 2025 and January 2026. These declines may suggest a seasonal pattern, but more historical data would be needed to confirm this.
-The 12-month forecast projects continued revenue growth, reaching approximately $320,616 in monthly subscription revenue by January 2027.
-Although the historical data showed declines in January, the forecast does not reflect that same pattern. Instead, it projects steady growth over the next 12 months.
+Total revenue showed an overall increase, although there were noticeable declines in January 2025 and January 2026.  These declines may suggest a seasonal pattern, but more historical data would be needed to confirm this.
+
+The 12-month forecast projects approximately $3,334,224 in total revenue from February 2026 through January 2027.  Monthly revenue is expected to increase from approximately $235,088 in February 2026 to $320,616 by January 2027.
+
+Although the historical data showed declines in January, the forecast does not reflect the same pattern.  Instead, it projects steady growth over the next 12 months.
+
+Forecast Settings:
+Forecast Length: 12 months
+Seasonality: Automatic
+Prediction Interval: 95%
+Ignore Last: 0
 
 ### CAC vs. LTV Analysis
 
