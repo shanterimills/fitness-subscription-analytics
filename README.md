@@ -16,7 +16,7 @@ The 12-month forecast projects approximately $3,334,224 in total revenue from Fe
 
 Although the historical data showed declines in January, the forecast does not reflect the same pattern.  Instead, it projects steady growth over the next 12 months.
 
-Forecast Settings:
+**Forecast Settings:**
 Forecast Length: 12 months
 Seasonality: Automatic
 Prediction Interval: 95%
