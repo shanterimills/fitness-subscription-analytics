@@ -18,11 +18,8 @@ Although the historical data showed declines in January, the forecast does not r
 
 **Forecast Settings:**
 Forecast Length: 12 months
-
 Seasonality: Automatic
-
 Prediction Interval: 95%
-
 Ignore Last: 0
 
 ### CAC vs. LTV Analysis
